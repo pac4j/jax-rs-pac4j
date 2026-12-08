@@ -16,7 +16,7 @@
     <!-- Do not silently accept a test engine that cannot discover our tests. -->
     <failIfNoTests>true</failIfNoTests>
 
-    <xml.bind-api.version>4.0.5</xml.bind-api.version>
+    <xml.bind-api.version>4.0.6</xml.bind-api.version>
     <activation-api.version>2.1.4</activation-api.version>
 
     <!-- same version as in org.glassfish.jersey:project -->
