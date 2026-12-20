@@ -11,7 +11,7 @@
   <name>pac4j implementation for RESTEasy 7</name>
 
   <properties>
-    <resteasy.version>7.0.6.Final</resteasy.version>
+    <resteasy.version>7.0.7.Final</resteasy.version>
     <failIfNoTests>true</failIfNoTests>
 
     <cdi-api.version>4.1.0</cdi-api.version>
@@ -19,7 +19,7 @@
     <inject-api.version>2.0.1.MR</inject-api.version>
 
     <jersey.version>4.0.3</jersey.version>
-    <weld.version>6.0.4.Final</weld.version>
+    <weld.version>6.0.5.Final</weld.version>
     <undertow.version>2.4.4.Final</undertow.version>
     <undertow-ee.version>2.0.3.Final</undertow-ee.version>
     <jboss-logging.version>3.6.3.Final</jboss-logging.version>
